@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Catalog</title>
+</head>
+<body>
+
+<table style="width:100%; border:1px solid #999; border-collapse:collapse; font-family:Arial, sans-serif;">
+    <thead>
+        <tr>
+            <th colspan="5" style="border:1px solid #999; padding:8px; background:#f2f2f2; text-align:left;">
+                Product Catalog
+            </th>
+        </tr>
+        <tr>
+            <th style="border:1px solid #999; padding:8px; background:#fafafa;">Product Name</th>
+            <th style="border:1px solid #999; padding:8px; background:#fafafa;">Product Image</th>
+            <th style="border:1px solid #999; padding:8px; background:#fafafa;">Price</th>
+            <th style="border:1px solid #999; padding:8px; background:#fafafa;">Description</th>
+            <th style="border:1px solid #999; padding:8px; background:#fafafa;">Availability</th>
+        </tr>
+    </thead>
+
+    <!-- Product 1 (rowspan to merge image and availability across variants) -->
+    <tr>
+        <td style="border:1px solid #999; padding:8px; font-weight:bold;">Wireless Headphones</td>
+        <td style="border:1px solid #999; padding:8px; text-align:center;" rowspan="2">
+            <img src="https://via.placeholder.com/100" alt="Wireless Headphones" style="display:block; margin:auto;">
+        </td>
+        <td style="border:1px solid #999; padding:8px;">₹2,999</td>
+        <td style="border:1px solid #999; padding:8px;">Bluetooth 5.3, 30h battery, noise isolation.</td>
+        <td style="border:1px solid #999; padding:8px; color:green;" rowspan="2">In stock</td>
+    </tr>
+    <tr>
+        <td style="border:1px solid #999; padding:8px;">Wireless Headphones (Black)</td>
+        <td style="border:1px solid #999; padding:8px;">₹3,199</td>
+        <td style="border:1px solid #999; padding:8px;">Includes mic and fast charging.</td>
+    </tr>
+
+    <!-- Separator row (colspan to create a visual break) -->
+    <tr>
+        <td colspan="5" style="border:1px solid #999; padding:6px; background:#f9f9f9; text-align:center;">
+            —
+        </td>
+    </tr>
+
+    <!-- Product 2 -->
+    <tr>
+        <td style="border:1px solid #999; padding:8px; font-weight:bold;">Smartwatch Series X</td>
+        <td style="border:1px solid #999; padding:8px; text-align:center;" rowspan="2">
+            <img src="https://via.placeholder.com/100" alt="Smartwatch Series X" style="display:block; margin:auto;">
+        </td>
+        <td style="border:1px solid #999; padding:8px;">₹5,499</td>
+        <td style="border:1px solid #999; padding:8px;">Heart-rate monitor, sleep tracking, water-resistant.</td>
+        <td style="border:1px solid #999; padding:8px; color:red;" rowspan="2">Out of stock</td>
+    </tr>
+    <tr>
+        <td style="border:1px solid #999; padding:8px;">Smartwatch Series X (Silver)</td>
+        <td style="border:1px solid #999; padding:8px;">₹5,799</td>
+        <td style="border:1px solid #999; padding:8px;">Metal strap, GPS, 7-day battery life.</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
